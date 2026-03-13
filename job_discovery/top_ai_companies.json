@@ -1,0 +1,188 @@
+[
+  {
+    "company": "Google",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "Machine Learning", "GenAI", "LLM"]
+    }
+  },
+  {
+    "company": "Microsoft",
+    "url": "https://careers.microsoft.com/us/en/search-results",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "Azure", "ML", "GenAI"]
+    }
+  },
+  {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/en/search",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "AWS", "Machine Learning"]
+    }
+  },
+  {
+    "company": "Meta",
+    "url": "https://www.metacareers.com/jobs",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "Research"]
+    }
+  },
+  {
+    "company": "OpenAI",
+    "url": "https://openai.com/careers/search",
+    "filters": {
+      "keywords": ["Engineer", "AI", "ML", "Research"]
+    }
+  },
+  {
+    "company": "Anthropic",
+    "url": "https://www.anthropic.com/careers",
+    "filters": {
+      "keywords": ["Engineer", "ML", "Research", "AI"]
+    }
+  },
+  {
+    "company": "Databricks",
+    "url": "https://www.databricks.com/company/careers/open-positions",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "Engineer", "Data"]
+    }
+  },
+  {
+    "company": "Nvidia",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "filters": {
+      "keywords": ["AI", "ML", "Deep Learning", "Engineer"]
+    }
+  },
+  {
+    "company": "Salesforce",
+    "url": "https://careers.salesforce.com/en/jobs",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "Einstein", "Engineer"]
+    }
+  },
+  {
+    "company": "Adobe",
+    "url": "https://careers.adobe.com/us/en/search-results",
+    "filters": {
+      "keywords": ["AI", "ML", "Machine Learning", "Sensei"]
+    }
+  },
+  {
+    "company": "Snowflake",
+    "url": "https://careers.snowflake.com/us/en/search-results",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "Engineer", "Data"]
+    }
+  },
+  {
+    "company": "Oracle",
+    "url": "https://careers.oracle.com/jobs",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "Cloud", "Engineer"]
+    }
+  },
+  {
+    "company": "IBM",
+    "url": "https://www.ibm.com/careers/search",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "Watson", "ML", "Engineer"]
+    }
+  },
+  {
+    "company": "SAP",
+    "url": "https://jobs.sap.com/search/",
+    "filters": {
+      "keywords": ["AI", "ML", "Machine Learning", "Engineer"]
+    }
+  },
+  {
+    "company": "Atlassian",
+    "url": "https://www.atlassian.com/company/careers/all-jobs",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "Engineer", "Platform"]
+    }
+  },
+  {
+    "company": "Stripe",
+    "url": "https://stripe.com/jobs/search",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "Engineer"]
+    }
+  },
+  {
+    "company": "Airbnb",
+    "url": "https://careers.airbnb.com/positions/",
+    "filters": {
+      "keywords": ["AI", "ML", "Machine Learning", "Engineer"]
+    }
+  },
+  {
+    "company": "Uber",
+    "url": "https://www.uber.com/us/en/careers/list/",
+    "filters": {
+      "keywords": ["AI", "ML", "Machine Learning", "Engineer"]
+    }
+  },
+  {
+    "company": "Hugging Face",
+    "url": "https://huggingface.co/jobs",
+    "filters": {
+      "keywords": ["Engineer", "ML", "AI", "Research"]
+    }
+  },
+  {
+    "company": "Cohere",
+    "url": "https://cohere.com/careers",
+    "filters": {
+      "keywords": ["AI", "ML", "LLM", "Engineer"]
+    }
+  },
+  {
+    "company": "Scale AI",
+    "url": "https://scale.com/careers",
+    "filters": {
+      "keywords": ["AI", "ML", "Engineer", "Platform"]
+    }
+  },
+  {
+    "company": "Inflection AI",
+    "url": "https://inflection.ai/careers",
+    "filters": {
+      "keywords": ["AI", "ML", "Engineer"]
+    }
+  },
+  {
+    "company": "Character.AI",
+    "url": "https://jobs.ashbyhq.com/character",
+    "filters": {
+      "keywords": ["AI", "ML", "Engineer"]
+    }
+  },
+  {
+    "company": "Weights & Biases",
+    "url": "https://wandb.ai/careers",
+    "filters": {
+      "keywords": ["AI", "ML", "Engineer", "Platform"]
+    }
+  },
+  {
+    "company": "LangChain",
+    "url": "https://www.langchain.com/careers",
+    "filters": {
+      "keywords": ["AI", "LLM", "Engineer"]
+    }
+  }
+]

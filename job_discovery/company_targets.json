@@ -1,0 +1,42 @@
+[
+  {
+    "company": "Atlassian",
+    "url": "https://www.atlassian.com/company/careers/all-jobs",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["Engineer", "Software", "AI", "ML"]
+    }
+  },
+  {
+    "company": "Google",
+    "url": "https://careers.google.com/jobs/results/",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "Machine Learning", "GenAI"]
+    }
+  },
+  {
+    "company": "Microsoft",
+    "url": "https://careers.microsoft.com/us/en/search-results",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "Azure"]
+    }
+  },
+  {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/en/search",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "Machine Learning", "AWS"]
+    }
+  },
+  {
+    "company": "Meta",
+    "url": "https://www.metacareers.com/jobs",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "GenAI"]
+    }
+  }
+]

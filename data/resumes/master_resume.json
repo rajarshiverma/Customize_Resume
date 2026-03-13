@@ -1,0 +1,517 @@
+{
+  "personal_info": {
+    "name": "Rajarshi Verma",
+    "title": "Senior GenAI & Platform Engineer | 5+ Years",
+    "summary": "Senior GenAI and Platform Engineer with 5+ years of experience building production-grade AI platforms and cloud-native systems. Specialized in Retrieval-Augmented Generation (vector and graph-based), Agentic AI workflows, and enterprise AI solutions designed under security, auditability, and scalability constraints. Strong background in Python, AWS, and DevOps automation.",
+    "contact": {
+      "email": "rajverma9719@gmail.com",
+      "phone": "+91 8283088697",
+      "linkedin": "https://www.linkedin.com/in/rajarshi-verma-775a10184/",
+      "github": "https://github.com/rajarshiverma",
+      "website": "https://rajarshiverma-website.vercel.app/",
+      "location": "Pune"
+    }
+  },
+  "experiences": [
+    {
+      "company": "Epam Systems",
+      "title": "Senior Systems Engineer",
+      "location": null,
+      "start_date": "2025-05-05",
+      "end_date": null,
+      "description": null,
+      "bullet_points": [
+        {
+          "text": "Designed and deployed a production-grade RAG platform using AWS Bedrock and PostgreSQL (pgvector), enabling semantic retrieval over enterprise documents with strict provenance enforcement.",
+          "keywords": [
+            "RAG platform",
+            "AWS Bedrock",
+            "PostgreSQL",
+            "pgvector",
+            "semantic retrieval",
+            "provenance enforcement"
+          ],
+          "importance_score": 0.8
+        },
+        {
+          "text": "Implemented Graph-based RAG using Neo4j and OpenSearch to model complex document relationships and improve retrieval relevance.",
+          "keywords": [
+            "Graph-based RAG",
+            "Neo4j",
+            "OpenSearch",
+            "document relationships",
+            "retrieval relevance"
+          ],
+          "importance_score": 0.8
+        },
+        {
+          "text": "Built Agentic AI workflows for deployment automation and template generation, leveraging AWS services including SageMaker, ECS, Lambda, IAM, CloudFormation, RDS, and CloudWatch.",
+          "keywords": [
+            "Agentic AI workflows",
+            "deployment automation",
+            "template generation",
+            "AWS",
+            "SageMaker",
+            "ECS",
+            "Lambda",
+            "IAM",
+            "CloudFormation",
+            "RDS",
+            "CloudWatch"
+          ],
+          "importance_score": 0.8
+        },
+        {
+          "text": "Contributed to an in-house Agentic AI orchestration platform enabling multi-agent execution, tool-calling, and workflow coordination.",
+          "keywords": [
+            "Agentic AI orchestration platform",
+            "multi-agent execution",
+            "tool-calling",
+            "workflow coordination"
+          ],
+          "importance_score": 0.8
+        }
+      ],
+      "keywords": [
+        "RAG",
+        "AWS Bedrock",
+        "PostgreSQL",
+        "Neo4j",
+        "OpenSearch",
+        "Agentic AI",
+        "AWS Services"
+      ],
+      "relevance_score": 0.7
+    },
+    {
+      "company": "Infosys",
+      "title": "Associate Consultant",
+      "location": null,
+      "start_date": "2021-06-21",
+      "end_date": "2025-02-28",
+      "description": null,
+      "bullet_points": [
+        {
+          "text": "Designed and maintained CI/CD pipelines using Terraform and Jenkins for automated deployments across AWS environments.",
+          "keywords": [
+            "CI/CD pipelines",
+            "Terraform",
+            "Jenkins",
+            "automated deployments",
+            "AWS environments"
+          ],
+          "importance_score": 0.8
+        },
+        {
+          "text": "Developed Python and Django backend services, including LLM-driven automation for C# to Java code transformation and utilizing React for creating user interface.",
+          "keywords": [
+            "Python",
+            "Django",
+            "backend services",
+            "LLM-driven automation",
+            "C#",
+            "Java",
+            "React",
+            "user interface"
+          ],
+          "importance_score": 0.8
+        },
+        {
+          "text": "Built and operated containerized workloads using Docker and Kubernetes (EKS), ensuring scalability and reliability.",
+          "keywords": [
+            "containerized workloads",
+            "Docker",
+            "Kubernetes",
+            "EKS",
+            "scalability",
+            "reliability"
+          ],
+          "importance_score": 0.8
+        },
+        {
+          "text": "Managed AWS infrastructure including EC2, VPC, S3, Lambda, Parameter Store, and EKS, with monitoring via Prometheus and Grafana.",
+          "keywords": [
+            "AWS infrastructure",
+            "EC2",
+            "VPC",
+            "S3",
+            "Lambda",
+            "Parameter Store",
+            "EKS",
+            "Prometheus",
+            "Grafana"
+          ],
+          "importance_score": 0.8
+        },
+        {
+          "text": "Designed and delivered 'Scrum AI', a GenAI-powered chatbot integrated with Jira APIs, improving Scrum team efficiency by 25%.",
+          "keywords": [
+            "Scrum AI",
+            "GenAI-powered chatbot",
+            "Jira APIs",
+            "Scrum team efficiency"
+          ],
+          "importance_score": 0.8
+        }
+      ],
+      "keywords": [
+        "CI/CD",
+        "Terraform",
+        "Jenkins",
+        "AWS",
+        "Python",
+        "Django",
+        "LLM",
+        "React",
+        "Docker",
+        "Kubernetes",
+        "EKS",
+        "Prometheus",
+        "Grafana",
+        "GenAI",
+        "Jira"
+      ],
+      "relevance_score": 0.7
+    },
+    {
+      "company": "Pradan",
+      "title": "Development Apprentice",
+      "location": null,
+      "start_date": "2020-10-15",
+      "end_date": "2021-05-31",
+      "description": null,
+      "bullet_points": [
+        {
+          "text": "Data management for SMEs from spreadsheet using python.",
+          "keywords": [
+            "Data management",
+            "SMEs",
+            "spreadsheet",
+            "python"
+          ],
+          "importance_score": 0.8
+        },
+        {
+          "text": "Provided professional assistance and mobilized resources to uplift a community of over 5 Lakhs.",
+          "keywords": [
+            "professional assistance",
+            "mobilized resources",
+            "community upliftment"
+          ],
+          "importance_score": 0.8
+        }
+      ],
+      "keywords": [
+        "Data Management",
+        "Python",
+        "Community Development"
+      ],
+      "relevance_score": 0.7
+    }
+  ],
+  "education": [
+    {
+      "institution": "Dr. B.R. Ambedkar National Institute of Technology Jalandhar",
+      "degree": "Bachelor of Technology",
+      "location": "Jalandhar, Punjab",
+      "graduation_date": "2020-06-01",
+      "gpa": null,
+      "honors": null,
+      "relevant_coursework": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "GenAI & LLM Systems",
+      "skills": [
+        {
+          "name": "RAG (Vector & Graph)",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Agentic AI",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "LangGraph",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "HuggingFace",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Transformers",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "AWS Bedrock",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Google Gemini",
+          "level": "advanced",
+          "years": null
+        }
+      ]
+    },
+    {
+      "category": "Languages & Data",
+      "skills": [
+        {
+          "name": "Python",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Javascript",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "FastAPI",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Django",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Flask",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "React",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "HTML",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "CSS",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "PostgreSQL",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "pgvector",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Neo4j",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "OpenSearch",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Redis",
+          "level": "advanced",
+          "years": null
+        }
+      ]
+    },
+    {
+      "category": "Cloud & DevOps",
+      "skills": [
+        {
+          "name": "AWS",
+          "level": "expert",
+          "years": null
+        },
+        {
+          "name": "Docker",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Kubernetes",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Terraform",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Jenkins",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "GitLab CI/CD",
+          "level": "advanced",
+          "years": null
+        }
+      ]
+    },
+    {
+      "category": "ML & Data Processing",
+      "skills": [
+        {
+          "name": "PyTorch",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "TensorFlow",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Sentence-Transformers",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "NumPy",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Pandas",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Docling",
+          "level": "advanced",
+          "years": null
+        }
+      ]
+    },
+    {
+      "category": "Foundations",
+      "skills": [
+        {
+          "name": "System Design",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Linux",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "OOP",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Async Processing",
+          "level": "advanced",
+          "years": null
+        },
+        {
+          "name": "Agile Methodologies",
+          "level": "advanced",
+          "years": null
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Enterprise-Grade RAG Platform",
+      "description": null,
+      "technologies": [
+        "Python",
+        "Docker",
+        "PostgreSQL",
+        "pgvector",
+        "Redis",
+        "Gemini",
+        "Streamlit"
+      ],
+      "bullet_points": [
+        {
+          "text": "Built an enterprise RAG platform addressing firewall restrictions, auditability, and document provenance, with event-driven ingestion and strict chunk-level citation to prevent hallucinations.",
+          "keywords": [
+            "enterprise RAG platform",
+            "firewall restrictions",
+            "auditability",
+            "document provenance",
+            "event-driven ingestion",
+            "chunk-level citation",
+            "hallucinations"
+          ],
+          "importance_score": 0.8
+        },
+        {
+          "text": "Enabled hybrid LLM execution using cloud (Gemini) and local models (Ollama), with async processing via Redis + ARQ and multi-container orchestration using Docker Compose.",
+          "keywords": [
+            "hybrid LLM execution",
+            "cloud models",
+            "Gemini",
+            "local models",
+            "Ollama",
+            "async processing",
+            "Redis",
+            "ARQ",
+            "multi-container orchestration",
+            "Docker Compose"
+          ],
+          "importance_score": 0.8
+        }
+      ],
+      "url": null,
+      "date": "2025-12-01",
+      "relevance_score": 0.7
+    },
+    {
+      "name": "Image Analyzer App",
+      "description": null,
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "RAG",
+        "AWS"
+      ],
+      "bullet_points": [
+        {
+          "text": "Developed an RAG-powered image analysis service converting visual inputs into structured textual insights, deployed on AWS with CI/CD automation.",
+          "keywords": [
+            "RAG-powered",
+            "image analysis service",
+            "visual inputs",
+            "structured textual insights",
+            "AWS",
+            "CI/CD automation"
+          ],
+          "importance_score": 0.8
+        }
+      ],
+      "url": null,
+      "date": "2024-11-01",
+      "relevance_score": 0.7
+    }
+  ],
+  "certifications": [],
+  "metadata": {
+    "source": "resume.tex",
+    "parsed_at": "2024-07-30T12:00:00Z",
+    "parsed_by": "gemini-llm"
+  }
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Discovery - AI Resume Customizer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-primary">
+        <div class="container-fluid">
+            <span class="navbar-brand mb-0 h1">🎯 AI Resume Customizer</span>
+            <div class="d-flex">
+                <a href="/" class="btn btn-outline-light me-2">Generate</a>
+                <a href="/tracker" class="btn btn-outline-light me-2">Tracker</a>
+                <a href="/jobs" class="btn btn-light">Jobs</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2>🔍 Job Discovery</h2>
+            <button class="btn btn-primary" onclick="scanJobs()" id="scanBtn">
+                <span id="scanBtnText">🔄 Scan for Jobs</span>
+                <span id="scanSpinner" class="spinner-border spinner-border-sm d-none" role="status"></span>
+            </button>
+        </div>
+
+        <!-- Statistics Cards -->
+        <div class="row mb-4">
+            <div class="col-md-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3 class="card-title">{{ stats.total }}</h3>
+                        <p class="card-text text-muted">Total Jobs</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card text-center border-success">
+                    <div class="card-body">
+                        <h3 class="card-title text-success">{{ stats.high }}</h3>
+                        <p class="card-text text-muted">High Match (≥85%)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card text-center border-warning">
+                    <div class="card-body">
+                        <h3 class="card-title text-warning">{{ stats.medium }}</h3>
+                        <p class="card-text text-muted">Review (70-84%)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card text-center border-secondary">
+                    <div class="card-body">
+                        <h3 class="card-title text-secondary">{{ stats.low }}</h3>
+                        <p class="card-text text-muted">Low Match (<70%)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scan Result Alert -->
+        <div id="scanResult" class="alert" style="display: none;"></div>
+
+        <!-- Jobs List -->
+        {% if jobs|length > 0 %}
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Matching Jobs (≥70%)</h5>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Match</th>
+                                <th>Company</th>
+                                <th>Title</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for job in jobs %}
+                            <tr>
+                                <td>
+                                    <span class="badge
+                                        {% if job.match >= 85 %}bg-success
+                                        {% elif job.match >= 70 %}bg-warning
+                                        {% else %}bg-secondary{% endif %}">
+                                        {{ job.match }}%
+                                    </span>
+                                </td>
+                                <td>{{ job.company }}</td>
+                                <td>{{ job.title }}</td>
+                                <td>
+                                    {% if job.url %}
+                                    <a href="{{ job.url }}" target="_blank" class="btn btn-sm btn-outline-primary">
+                                        🔗 View Job
+                                    </a>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        {% else %}
+        <div class="alert alert-info" role="alert">
+            <h4 class="alert-heading">No matching jobs found</h4>
+            <p>Click "Scan for Jobs" to discover new opportunities that match your profile.</p>
+            <hr>
+            <p class="mb-0">The system scans RemoteOK and calculates semantic match scores using AI.</p>
+        </div>
+        {% endif %}
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        async function scanJobs() {
+            const btn = document.getElementById('scanBtn');
+            const btnText = document.getElementById('scanBtnText');
+            const spinner = document.getElementById('scanSpinner');
+            const result = document.getElementById('scanResult');
+
+            // Show loading
+            btn.disabled = true;
+            btnText.classList.add('d-none');
+            spinner.classList.remove('d-none');
+            result.style.display = 'none';
+
+            try {
+                const response = await fetch('/api/scan-jobs', {
+                    method: 'POST'
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    result.className = 'alert alert-success';
+                    result.innerHTML = `
+                        <h5>✅ Scan Complete!</h5>
+                        <p>Discovered: ${data.stats.discovered || 'N/A'} jobs</p>
+                        <p>High matches: ${data.stats.high || 0} | For review: ${data.stats.review || 0}</p>
+                        <button class="btn btn-success" onclick="location.reload()">Refresh Page</button>
+                    `;
+                } else {
+                    result.className = 'alert alert-danger';
+                    result.innerHTML = `
+                        <h5>❌ Scan Failed</h5>
+                        <p>${data.error}</p>
+                    `;
+                }
+                result.style.display = 'block';
+
+            } catch (error) {
+                result.className = 'alert alert-danger';
+                result.innerHTML = `
+                    <h5>❌ Error</h5>
+                    <p>${error.message}</p>
+                `;
+                result.style.display = 'block';
+            } finally {
+                btn.disabled = false;
+                btnText.classList.remove('d-none');
+                spinner.classList.add('d-none');
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+[
+  {
+    "company": "OpenAI",
+    "url": "https://openai.com/careers/search",
+    "filters": {
+      "keywords": ["Engineer", "AI", "ML", "Research"]
+    }
+  },
+  {
+    "company": "Anthropic",
+    "url": "https://www.anthropic.com/careers",
+    "filters": {
+      "keywords": ["Engineer", "ML", "Research", "AI"]
+    }
+  },
+  {
+    "company": "Databricks",
+    "url": "https://www.databricks.com/company/careers/open-positions",
+    "filters": {
+      "location": "Remote",
+      "keywords": ["AI", "ML", "Engineer", "Data"]
+    }
+  },
+  {
+    "company": "Hugging Face",
+    "url": "https://huggingface.co/jobs",
+    "filters": {
+      "keywords": ["Engineer", "ML", "AI", "Research"]
+    }
+  },
+  {
+    "company": "Cohere",
+    "url": "https://cohere.com/careers",
+    "filters": {
+      "keywords": ["AI", "ML", "LLM", "Engineer"]
+    }
+  },
+  {
+    "company": "Scale AI",
+    "url": "https://scale.com/careers",
+    "filters": {
+      "keywords": ["AI", "ML", "Engineer", "Platform"]
+    }
+  },
+  {
+    "company": "Weights & Biases",
+    "url": "https://wandb.ai/careers",
+    "filters": {
+      "keywords": ["AI", "ML", "Engineer", "Platform"]
+    }
+  }
+]
